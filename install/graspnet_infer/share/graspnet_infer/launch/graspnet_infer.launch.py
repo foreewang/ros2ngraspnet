@@ -11,12 +11,16 @@ def generate_launch_description():
             output="screen",
             parameters=[
                 {
+                    "rgb_topic": "/perception/rgb/image_raw",
+                    "depth_topic": "/perception/depth/image_raw",
+                    "camera_info_topic": "/perception/camera_info",
                     "output_topic": "/grasp_candidates",
-                    "frame_id": "panda_link0",
+                    "output_frame_id": "panda_link0",
                     "position": [0.40, 0.00, 0.40],
                     "orientation": [0.0, 0.0, 0.0, 1.0],
+                    "queue_size": 10,
+                    "slop": 0.1,
                     "publish_once": True,
-                    "delay_sec": 2.0,
                 }
             ],
         )
