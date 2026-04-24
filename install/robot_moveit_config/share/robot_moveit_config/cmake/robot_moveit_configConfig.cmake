@@ -1,0 +1,1 @@
+/home/foreewang/projects/grasp_ws/build/robot_moveit_config/ament_cmake_core/robot_moveit_configConfig.cmake

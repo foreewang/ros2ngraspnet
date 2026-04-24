@@ -1,0 +1,6 @@
+source;share/graspnet_infer/hook/pythonpath.ps1
+source;share/graspnet_infer/hook/pythonpath.dsv
+source;share/graspnet_infer/hook/pythonpath.sh
+source;share/graspnet_infer/hook/ament_prefix_path.ps1
+source;share/graspnet_infer/hook/ament_prefix_path.dsv
+source;share/graspnet_infer/hook/ament_prefix_path.sh

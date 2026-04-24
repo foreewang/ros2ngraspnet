@@ -1,0 +1,1 @@
+/home/foreewang/projects/grasp_ws/src/pymoveit2/examples/ex_allow_collisions.py
